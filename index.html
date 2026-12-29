@@ -32,6 +32,7 @@
     <link rel="stylesheet" href="styles.css">
 
     <style>
+        #certGrid[data-collapsed="true"] .cert-item:nth-child(n+7) { display: none !important; }
         body {
             font-family: 'Inter', sans-serif;
         }
@@ -141,12 +142,11 @@
 
             <!-- Desktop Navigation Links -->
             <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-[#A7B3C7] light:text-slate-600">
-                <a href="#home" class="hover:text-[#38BDF8] transition-colors nav-link">Home</a>
                 <a href="#about" class="hover:text-[#38BDF8] transition-colors nav-link">About</a>
+                <a href="#services" class="hover:text-[#38BDF8] transition-colors nav-link">Services</a>
+                <a href="#projects" class="hover:text-[#38BDF8] transition-colors nav-link">Projects</a>
                 <a href="#experience" class="hover:text-[#38BDF8] transition-colors nav-link">Experience</a>
                 <a href="#skills" class="hover:text-[#38BDF8] transition-colors nav-link">Skills</a>
-                <a href="#projects" class="hover:text-[#38BDF8] transition-colors nav-link">Projects</a>
-                <a href="#certifications" class="hover:text-[#38BDF8] transition-colors nav-link">Certifications</a>
                 <a href="#education" class="hover:text-[#38BDF8] transition-colors nav-link">Education</a>
                 <a href="#contact" class="hover:text-[#38BDF8] transition-colors nav-link">Contact</a>
             </nav>
@@ -178,12 +178,11 @@
 
         <!-- Mobile Drawer Navigation -->
         <div id="mobileMenu" class="hidden lg:hidden bg-[#111827] light:bg-white border-b border-[#293449] light:border-slate-200 px-6 py-6 space-y-4">
-            <a href="#home" class="block text-base font-medium text-[#A7B3C7] light:text-slate-700 hover:text-[#38BDF8] mobile-link">Home</a>
             <a href="#about" class="block text-base font-medium text-[#A7B3C7] light:text-slate-700 hover:text-[#38BDF8] mobile-link">About</a>
+            <a href="#services" class="block text-base font-medium text-[#A7B3C7] light:text-slate-700 hover:text-[#38BDF8] mobile-link">Services</a>
+            <a href="#projects" class="block text-base font-medium text-[#A7B3C7] light:text-slate-700 hover:text-[#38BDF8] mobile-link">Projects</a>
             <a href="#experience" class="block text-base font-medium text-[#A7B3C7] light:text-slate-700 hover:text-[#38BDF8] mobile-link">Experience</a>
             <a href="#skills" class="block text-base font-medium text-[#A7B3C7] light:text-slate-700 hover:text-[#38BDF8] mobile-link">Skills</a>
-            <a href="#projects" class="block text-base font-medium text-[#A7B3C7] light:text-slate-700 hover:text-[#38BDF8] mobile-link">Projects</a>
-            <a href="#certifications" class="block text-base font-medium text-[#A7B3C7] light:text-slate-700 hover:text-[#38BDF8] mobile-link">Certifications</a>
             <a href="#education" class="block text-base font-medium text-[#A7B3C7] light:text-slate-700 hover:text-[#38BDF8] mobile-link">Education</a>
             <a href="#contact" class="block text-base font-medium text-[#A7B3C7] light:text-slate-700 hover:text-[#38BDF8] mobile-link">Contact</a>
             <div class="pt-4 border-t border-[#293449] light:border-slate-200">
@@ -388,7 +387,387 @@
             </div>
         </section>
 
-        <!-- Professional Experience Timeline -->
+        <section id="services" class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto space-y-3 mb-12">
+                    <span class="text-[#38BDF8] font-bold text-xs uppercase tracking-widest">What I Do</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#F8FAFC] light:text-slate-900 tracking-tight">How I Can Help</h2>
+                    <p class="text-base text-[#A7B3C7] light:text-slate-600">Five areas where I help teams work faster and communicate better.</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <div class="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] p-6 rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 shadow-lg space-y-4 hover:border-[#38BDF8] transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-sky-500/10 text-[#38BDF8] flex items-center justify-center text-xl"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="text-lg font-bold text-[#F8FAFC] light:text-slate-900">Websites & Web Apps</h3>
+                        <p class="text-sm text-[#A7B3C7] light:text-slate-600">Clear, fast sites and simple systems that a team can manage without a developer.</p>
+                        <ul class="space-y-2 text-sm text-[#A7B3C7] light:text-slate-600"><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>WordPress and custom pages</span></li><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Django and JavaScript apps</span></li><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Bangla and English content</span></li></ul>
+                    </div>
+                    <div class="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] p-6 rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 shadow-lg space-y-4 hover:border-[#38BDF8] transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-sky-500/10 text-[#38BDF8] flex items-center justify-center text-xl"><i class="fa-solid fa-gears"></i></div>
+                        <h3 class="text-lg font-bold text-[#F8FAFC] light:text-slate-900">Office Automation</h3>
+                        <p class="text-sm text-[#A7B3C7] light:text-slate-600">Less copying and pasting. Forms, sheets and emails that do the routine work.</p>
+                        <ul class="space-y-2 text-sm text-[#A7B3C7] light:text-slate-600"><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Google Forms and Sheets</span></li><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Google Apps Script</span></li><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Reports and email alerts</span></li></ul>
+                    </div>
+                    <div class="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] p-6 rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 shadow-lg space-y-4 hover:border-[#38BDF8] transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-sky-500/10 text-[#38BDF8] flex items-center justify-center text-xl"><i class="fa-solid fa-video"></i></div>
+                        <h3 class="text-lg font-bold text-[#F8FAFC] light:text-slate-900">Media & Content</h3>
+                        <p class="text-sm text-[#A7B3C7] light:text-slate-600">Field stories turned into photos, videos and reports people want to follow.</p>
+                        <ul class="space-y-2 text-sm text-[#A7B3C7] light:text-slate-600"><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Field photo and video coverage</span></li><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Video editing and scripts</span></li><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Reports and photo stories</span></li></ul>
+                    </div>
+                    <div class="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] p-6 rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 shadow-lg space-y-4 hover:border-[#38BDF8] transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-sky-500/10 text-[#38BDF8] flex items-center justify-center text-xl"><i class="fa-solid fa-bullhorn"></i></div>
+                        <h3 class="text-lg font-bold text-[#F8FAFC] light:text-slate-900">Social Media Marketing</h3>
+                        <p class="text-sm text-[#A7B3C7] light:text-slate-600">Pages that stay active, look consistent and reach the right people.</p>
+                        <ul class="space-y-2 text-sm text-[#A7B3C7] light:text-slate-600"><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Content planning and calendars</span></li><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Post design and captions</span></li><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Paid ads and boosting on Facebook and Instagram</span></li><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Campaigns and audience engagement</span></li></ul>
+                    </div>
+                    <div class="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] p-6 rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 shadow-lg space-y-4 hover:border-[#38BDF8] transition-all">
+                        <div class="w-12 h-12 rounded-xl bg-sky-500/10 text-[#38BDF8] flex items-center justify-center text-xl"><i class="fa-solid fa-chalkboard-user"></i></div>
+                        <h3 class="text-lg font-bold text-[#F8FAFC] light:text-slate-900">Digital Skills Training</h3>
+                        <p class="text-sm text-[#A7B3C7] light:text-slate-600">Hands-on sessions for beginners and working teams, in Bangla or English.</p>
+                        <ul class="space-y-2 text-sm text-[#A7B3C7] light:text-slate-600"><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>AI tools and prompting</span></li><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Office and IT basics</span></li><li class="flex gap-2"><i class="fa-solid fa-check text-emerald-400 mt-1 text-xs"></i><span>Online safety</span></li></ul>
+                    </div>
+                </div>
+                <div id="ad-results" class="mt-10 p-6 sm:p-8 rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200">
+                    <div class="flex flex-wrap items-center gap-3"><h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900">Ad campaigns I have already delivered</h3><span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-bold"><i class="fa-solid fa-circle-check"></i> Completed work</span></div>
+                    <p class="text-sm text-[#A7B3C7] light:text-slate-600 mt-2">I have run many paid campaigns on Facebook, Messenger and Instagram for different clients. These are the combined results of them.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-6">
+                        <div><span class="block text-3xl font-extrabold text-[#38BDF8]">50,000+</span><span class="text-sm text-[#A7B3C7] light:text-slate-600">conversations started</span></div>
+                        <div><span class="block text-3xl font-extrabold text-[#8B5CF6]">17M+</span><span class="text-sm text-[#A7B3C7] light:text-slate-600">times the ads were shown</span></div>
+                        <div><span class="block text-3xl font-extrabold text-emerald-400">৳7.37</span><span class="text-sm text-[#A7B3C7] light:text-slate-600">average cost per conversation</span></div>
+                    </div>
+                </div>
+                <div class="mt-10 p-6 sm:p-8 rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200">
+                    <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 mb-6">How I work</h3>
+                    <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <li class="space-y-1"><span class="text-[#38BDF8] font-extrabold text-2xl">1</span><h4 class="font-bold text-[#F8FAFC] light:text-slate-900">Listen</h4><p class="text-sm text-[#A7B3C7] light:text-slate-600">We talk through the problem and who will use it.</p></li>
+                        <li class="space-y-1"><span class="text-[#38BDF8] font-extrabold text-2xl">2</span><h4 class="font-bold text-[#F8FAFC] light:text-slate-900">Plan</h4><p class="text-sm text-[#A7B3C7] light:text-slate-600">You get a short plan: what, when and who does which part.</p></li>
+                        <li class="space-y-1"><span class="text-[#38BDF8] font-extrabold text-2xl">3</span><h4 class="font-bold text-[#F8FAFC] light:text-slate-900">Build</h4><p class="text-sm text-[#A7B3C7] light:text-slate-600">I work in small steps and show progress early.</p></li>
+                        <li class="space-y-1"><span class="text-[#38BDF8] font-extrabold text-2xl">4</span><h4 class="font-bold text-[#F8FAFC] light:text-slate-900">Hand over</h4><p class="text-sm text-[#A7B3C7] light:text-slate-600">I explain how it works and stay available for questions.</p></li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-20 bg-[#111827] light:bg-slate-100/70 border-y border-[#293449] light:border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto space-y-3 mb-12">
+                    <span class="text-[#38BDF8] font-bold text-xs uppercase tracking-widest">Portfolio Showcase</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#F8FAFC] light:text-slate-900 tracking-tight">Featured Projects</h2>
+                    <p class="text-base text-[#A7B3C7] light:text-slate-600">Websites, software and professional work across media, IT operations, training and publishing.</p>
+                </div>
+
+                <!-- Projects Filter Buttons -->
+                <div class="flex flex-wrap items-center justify-center gap-2 mb-10" id="projectFilters">
+                    <button data-filter="web" class="proj-filter active px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#38BDF8] text-white">Web & Software</button>
+                    <button data-filter="media" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">Media</button>
+                    <button data-filter="it" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">IT Ops</button>
+                    <button data-filter="marketing" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">Marketing</button>
+                    <button data-filter="training" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">Training</button>
+                    <button data-filter="publishing" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">Publishing</button>
+                    <button data-filter="all" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">All Projects</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projectsGrid">
+                    
+                    <!-- Web & software projects -->
+                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
+                        <div>
+                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
+                                <i class="fa-solid fa-globe text-5xl text-[#38BDF8] group-hover:scale-110 transition-transform"></i>
+                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">Website</span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Four-Language NGO Website</h3>
+                                <p class="text-xs font-medium text-[#38BDF8]">Islamic Aid Bangladesh</p>
+                                <p class="text-sm text-[#A7B3C7] light:text-slate-600">Redesign of the organization's WordPress website in English, Bangla, Turkish and Arabic, with a language switcher, program pages and impact figures.</p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">WordPress</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Multilingual</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">UI Design</span>
+                            </div>
+                            <a href="https://islamicaidbd.org" target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-[#38BDF8] hover:text-white text-[#38BDF8] light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
+                                Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
+                        <div>
+                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
+                                <img src="clinic.jpg" alt="Screenshot of Clinic Booking System" loading="lazy" class="absolute inset-0 w-full h-full object-cover object-left-top group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">Django</span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Clinic Booking System</h3>
+                                <p class="text-xs font-medium text-[#38BDF8]">Portfolio project, sample data</p>
+                                <p class="text-sm text-[#A7B3C7] light:text-slate-600">Appointment booking that turns doctors' working hours into slots, prevents double bookings and gives staff their own appointments page.</p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Python</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Django</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Automated Tests</span>
+                            </div>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="openCase('clinic')" class="py-2.5 rounded-xl bg-[#38BDF8] text-[#0B1020] hover:bg-sky-300 text-xs font-bold transition-all">Case Study</button>
+                                <a href="https://github.com/Asm-Rumman/django-clinic-booking" target="_blank" rel="noopener" class="py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 text-[#38BDF8] light:text-slate-800 text-xs font-bold border border-[#293449] light:border-slate-300 text-center hover:border-[#38BDF8] transition-all">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
+                        <div>
+                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
+                                <img src="roster.jpg" alt="Screenshot of Volunteer Shift Planner" loading="lazy" class="absolute inset-0 w-full h-full object-cover object-left-top group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">Django</span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Volunteer Shift Planner</h3>
+                                <p class="text-xs font-medium text-[#38BDF8]">Portfolio project, sample data</p>
+                                <p class="text-sm text-[#A7B3C7] light:text-slate-600">Plans volunteer shifts with capacity limits, blocks overlapping assignments and exports each roster as a CSV file.</p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Python</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Django</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">CSV Export</span>
+                            </div>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="openCase('roster')" class="py-2.5 rounded-xl bg-[#38BDF8] text-[#0B1020] hover:bg-sky-300 text-xs font-bold transition-all">Case Study</button>
+                                <a href="https://github.com/Asm-Rumman/django-volunteer-roster" target="_blank" rel="noopener" class="py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 text-[#38BDF8] light:text-slate-800 text-xs font-bold border border-[#293449] light:border-slate-300 text-center hover:border-[#38BDF8] transition-all">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
+                        <div>
+                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
+                                <img src="kanban.jpg" alt="Screenshot of Kanban Board" loading="lazy" class="absolute inset-0 w-full h-full object-cover object-left-top group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">JavaScript</span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Kanban Board</h3>
+                                <p class="text-xs font-medium text-[#38BDF8]">Portfolio project, sample data</p>
+                                <p class="text-sm text-[#A7B3C7] light:text-slate-600">A task board with work-in-progress limits. One core module runs both the browser page and a command-line tool, with no external packages.</p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">JavaScript</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Node.js</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Automated Tests</span>
+                            </div>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="openCase('kanban')" class="py-2.5 rounded-xl bg-[#38BDF8] text-[#0B1020] hover:bg-sky-300 text-xs font-bold transition-all">Case Study</button>
+                                <a href="https://github.com/Asm-Rumman/js-kanban-board" target="_blank" rel="noopener" class="py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 text-[#38BDF8] light:text-slate-800 text-xs font-bold border border-[#293449] light:border-slate-300 text-center hover:border-[#38BDF8] transition-all">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
+                        <div>
+                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
+                                <img src="log.jpg" alt="Screenshot of Web Server Log Analyzer" loading="lazy" class="absolute inset-0 w-full h-full object-cover object-left-top group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">Python</span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Web Server Log Analyzer</h3>
+                                <p class="text-xs font-medium text-[#38BDF8]">Portfolio project, sample data</p>
+                                <p class="text-sm text-[#A7B3C7] light:text-slate-600">A command-line tool that summarizes website traffic, busiest pages, errors and hourly requests from Apache or Nginx logs.</p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Python</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">CLI</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Data Analysis</span>
+                            </div>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="openCase('log')" class="py-2.5 rounded-xl bg-[#38BDF8] text-[#0B1020] hover:bg-sky-300 text-xs font-bold transition-all">Case Study</button>
+                                <a href="https://github.com/Asm-Rumman/python-log-analyzer" target="_blank" rel="noopener" class="py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 text-[#38BDF8] light:text-slate-800 text-xs font-bold border border-[#293449] light:border-slate-300 text-center hover:border-[#38BDF8] transition-all">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 1 -->
+                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" style="display:none" data-category="media">
+                        <div>
+                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
+                                <i class="fa-solid fa-photo-film text-5xl text-[#38BDF8] group-hover:scale-110 transition-transform"></i>
+                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">Media Production</span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Humanitarian Media & Field Coverage</h3>
+                                <p class="text-xs font-medium text-[#38BDF8]">Islamic Aid Bangladesh</p>
+                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
+                                    Media documentation, field reporting photography, videography, and digital storytelling for humanitarian development programs across Bangladesh.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Videography</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Field Reporting</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Content</span>
+                            </div>
+                            <button onclick="openProjectModal('Humanitarian Media & Field Coverage', 'Islamic Aid Bangladesh', 'Media documentation, field reporting photography, videography, and digital storytelling for humanitarian development programs across Bangladesh.', ['Videography', 'Field Reporting', 'Digital Communication'], 'IT & Media Officer', 'Ongoing Project')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-[#38BDF8] hover:text-white text-[#38BDF8] light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
+                                View Case Details <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" style="display:none" data-category="it">
+                        <div>
+                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
+                                <i class="fa-solid fa-network-wired text-5xl text-[#8B5CF6] group-hover:scale-110 transition-transform"></i>
+                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#8B5CF6] text-xs font-semibold backdrop-blur-sm border border-[#293449]">IT Operations</span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#8B5CF6] transition-colors">Organizational IT & Digital Support</h3>
+                                <p class="text-xs font-medium text-[#8B5CF6]">Phulkuri Ashar & Islamic Aid</p>
+                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
+                                    Managing daily IT infrastructure, hardware troubleshooting, software configuration, system upgrades, and organizational digital workflows.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Troubleshooting</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Networking</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Tech Support</span>
+                            </div>
+                            <button onclick="openProjectModal('Organizational IT & Digital Support', 'Phulkuri Ashar & Islamic Aid Bangladesh', 'Managing daily IT infrastructure, hardware troubleshooting, software configuration, system upgrades, and organizational digital workflows.', ['IT Infrastructure', 'Hardware Support', 'Network Maintenance'], 'IT Specialist / Officer', '2022 – Present')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-[#8B5CF6] hover:text-white text-[#8B5CF6] light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
+                                View Case Details <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" style="display:none" data-category="marketing">
+                        <div>
+                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
+                                <i class="fa-solid fa-rectangle-ad text-5xl text-emerald-400 group-hover:scale-110 transition-transform"></i>
+                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-emerald-400 text-xs font-semibold backdrop-blur-sm border border-[#293449]">Digital Marketing</span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-emerald-400 transition-colors">Digital Campaign & Content Planning</h3>
+                                <p class="text-xs font-medium text-emerald-400">N Islam Group</p>
+                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
+                                    Strategic campaign implementation, social media content design, audience engagement strategies, and branding communication.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Social Media</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Strategy</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Graphics</span>
+                            </div>
+                            <button onclick="openProjectModal('Digital Campaign & Content Planning', 'N Islam Group', 'Strategic campaign implementation, social media content design, audience engagement strategies, and branding communication.', ['Digital Marketing', 'SEO', 'Social Media Strategy'], 'Digital Marketing Executive', 'Jul 2025 – Dec 2025')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-emerald-500 hover:text-white text-emerald-400 light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
+                                View Case Details <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" style="display:none" data-category="training">
+                        <div>
+                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
+                                <i class="fa-solid fa-graduation-cap text-5xl text-amber-400 group-hover:scale-110 transition-transform"></i>
+                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-amber-400 text-xs font-semibold backdrop-blur-sm border border-[#293449]">Training</span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-amber-400 transition-colors">Technical Training & Digital Literacy</h3>
+                                <p class="text-xs font-medium text-amber-400">City Computer & Workshops</p>
+                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
+                                    Delivering structured computer learning sessions, office software instruction, AI productivity workshops, and digital literacy training.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Instruction</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Computer Skills</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">AI Productivity</span>
+                            </div>
+                            <button onclick="openProjectModal('Technical Training & Digital Literacy', 'City Computer & Corporate Workshops', 'Delivering structured computer learning sessions, office software instruction, AI productivity workshops, and digital literacy training.', ['Teaching', 'Curriculum Design', 'Digital Literacy'], 'Instructor', '2019 – Present')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-amber-500 hover:text-white text-amber-400 light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
+                                View Case Details <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" style="display:none" data-category="publishing">
+                        <div>
+                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
+                                <i class="fa-solid fa-newspaper text-5xl text-rose-400 group-hover:scale-110 transition-transform"></i>
+                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-rose-400 text-xs font-semibold backdrop-blur-sm border border-[#293449]">Publishing</span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-rose-400 transition-colors">Editorial & Feature Publishing</h3>
+                                <p class="text-xs font-medium text-rose-400">bdchild24.com</p>
+                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
+                                    Managing online publishing content, feature editorial review, article curation, and youth-focused content development.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Editorial</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Digital Portal</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Writing</span>
+                            </div>
+                            <button onclick="openProjectModal('Editorial & Feature Publishing', 'bdchild24.com', 'Managing online publishing content, feature editorial review, article curation, and youth-focused content development.', ['Feature Editing', 'Content Management', 'Journalism'], 'Feature Editor', 'Jan 2022 – Jun 2025')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-rose-500 hover:text-white text-rose-400 light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
+                                View Case Details <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
+                        <div>
+                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
+                                <i class="fa-brands fa-wordpress-simple text-5xl text-sky-400 group-hover:scale-110 transition-transform"></i>
+                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-sky-400 text-xs font-semibold backdrop-blur-sm border border-[#293449]">Web Dev</span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-sky-400 transition-colors">WordPress & Web Customization</h3>
+                                <p class="text-xs font-medium text-sky-400">Independent Projects</p>
+                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
+                                    Developing and customizing WordPress sites, configuring themes and plugins, optimizing performance, and managing content setups.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 space-y-4">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">WordPress</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Web Design</span>
+                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">CMS</span>
+                            </div>
+                            <button onclick="openProjectModal('WordPress & Web Customization', 'Independent & Organization Websites', 'Developing and customizing WordPress sites, configuring themes and plugins, optimizing performance, and managing content setups.', ['WordPress', 'HTML/CSS', 'CMS Setup'], 'Web Developer', 'Ongoing')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-sky-500 hover:text-white text-sky-400 light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
+                                View Case Details <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-12">
+                    <a href="https://github.com/Asm-Rumman" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#161F32] light:bg-white text-[#F8FAFC] light:text-slate-800 font-semibold text-sm border border-[#293449] light:border-slate-300 hover:border-[#38BDF8] transition-all">
+                        <i class="fa-brands fa-github"></i> More on GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
         <section id="experience" class="py-20">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
@@ -550,7 +929,6 @@
             </div>
         </section>
 
-        <!-- Skills & Expertise Section -->
         <section id="skills" class="py-20 bg-[#111827] light:bg-slate-100/70 border-y border-[#293449] light:border-slate-200">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
@@ -704,333 +1082,14 @@
             </div>
         </section>
 
-        <!-- Featured Projects Section -->
-        <section id="projects" class="py-20">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                
-                <!-- Section Header -->
-                <div class="text-center max-w-3xl mx-auto space-y-3 mb-12">
-                    <span class="text-[#38BDF8] font-bold text-xs uppercase tracking-widest">Portfolio Showcase</span>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#F8FAFC] light:text-slate-900 tracking-tight">Featured Projects</h2>
-                    <p class="text-base text-[#A7B3C7] light:text-slate-600">Websites, software and professional work across media, IT operations, training and publishing.</p>
-                </div>
-
-                <!-- Projects Filter Buttons -->
-                <div class="flex flex-wrap items-center justify-center gap-2 mb-10" id="projectFilters">
-                    <button data-filter="all" class="proj-filter active px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#38BDF8] text-white">All Projects</button>
-                    <button data-filter="web" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">Web & Software</button>
-                    <button data-filter="media" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">Media</button>
-                    <button data-filter="it" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">IT Ops</button>
-                    <button data-filter="marketing" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">Marketing</button>
-                    <button data-filter="training" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">Training</button>
-                    <button data-filter="publishing" class="proj-filter px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-[#161F32] light:bg-white text-[#A7B3C7] light:text-slate-700 border border-[#293449] light:border-slate-300 hover:text-[#38BDF8]">Publishing</button>
-                </div>
-
-                <!-- Projects Grid -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projectsGrid">
-                    
-                    <!-- Web & software projects -->
-                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
-                        <div>
-                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
-                                <i class="fa-solid fa-globe text-5xl text-[#38BDF8] group-hover:scale-110 transition-transform"></i>
-                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">Website</span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Four-Language NGO Website</h3>
-                                <p class="text-xs font-medium text-[#38BDF8]">Islamic Aid Bangladesh</p>
-                                <p class="text-sm text-[#A7B3C7] light:text-slate-600">Redesign of the organization's WordPress website in English, Bangla, Turkish and Arabic, with a language switcher, program pages and impact figures.</p>
-                            </div>
-                        </div>
-                        <div class="p-6 pt-0 space-y-4">
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">WordPress</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Multilingual</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">UI Design</span>
-                            </div>
-                            <a href="https://islamicaidbd.org" target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-[#38BDF8] hover:text-white text-[#38BDF8] light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
-                                Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
-                        <div>
-                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
-                                <i class="fa-solid fa-calendar-check text-5xl text-[#38BDF8] group-hover:scale-110 transition-transform"></i>
-                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">Django</span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Clinic Booking System</h3>
-                                <p class="text-xs font-medium text-[#38BDF8]">Portfolio project</p>
-                                <p class="text-sm text-[#A7B3C7] light:text-slate-600">Appointment booking that turns doctors' working hours into slots, prevents double bookings and gives staff their own appointments page.</p>
-                            </div>
-                        </div>
-                        <div class="p-6 pt-0 space-y-4">
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Python</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Django</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Automated Tests</span>
-                            </div>
-                            <a href="https://github.com/Asm-Rumman/django-clinic-booking" target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-[#38BDF8] hover:text-white text-[#38BDF8] light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
-                                View Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
-                        <div>
-                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
-                                <i class="fa-solid fa-people-group text-5xl text-[#8B5CF6] group-hover:scale-110 transition-transform"></i>
-                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">Django</span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Volunteer Shift Planner</h3>
-                                <p class="text-xs font-medium text-[#38BDF8]">Portfolio project</p>
-                                <p class="text-sm text-[#A7B3C7] light:text-slate-600">Plans volunteer shifts with capacity limits, blocks overlapping assignments and exports each roster as a CSV file.</p>
-                            </div>
-                        </div>
-                        <div class="p-6 pt-0 space-y-4">
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Python</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Django</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">CSV Export</span>
-                            </div>
-                            <a href="https://github.com/Asm-Rumman/django-volunteer-roster" target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-[#38BDF8] hover:text-white text-[#38BDF8] light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
-                                View Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
-                        <div>
-                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
-                                <i class="fa-solid fa-table-columns text-5xl text-[#38BDF8] group-hover:scale-110 transition-transform"></i>
-                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">JavaScript</span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Kanban Board</h3>
-                                <p class="text-xs font-medium text-[#38BDF8]">Portfolio project</p>
-                                <p class="text-sm text-[#A7B3C7] light:text-slate-600">A task board with work-in-progress limits. One core module runs both the browser page and a command-line tool, with no external packages.</p>
-                            </div>
-                        </div>
-                        <div class="p-6 pt-0 space-y-4">
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">JavaScript</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Node.js</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Automated Tests</span>
-                            </div>
-                            <a href="https://github.com/Asm-Rumman/js-kanban-board" target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-[#38BDF8] hover:text-white text-[#38BDF8] light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
-                                View Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
-                        <div>
-                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
-                                <i class="fa-solid fa-chart-column text-5xl text-[#8B5CF6] group-hover:scale-110 transition-transform"></i>
-                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">Python</span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Web Server Log Analyzer</h3>
-                                <p class="text-xs font-medium text-[#38BDF8]">Portfolio project</p>
-                                <p class="text-sm text-[#A7B3C7] light:text-slate-600">A command-line tool that summarizes website traffic, busiest pages, errors and hourly requests from Apache or Nginx logs.</p>
-                            </div>
-                        </div>
-                        <div class="p-6 pt-0 space-y-4">
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Python</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">CLI</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Data Analysis</span>
-                            </div>
-                            <a href="https://github.com/Asm-Rumman/python-log-analyzer" target="_blank" rel="noopener" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-[#38BDF8] hover:text-white text-[#38BDF8] light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
-                                View Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 1 -->
-                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="media">
-                        <div>
-                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
-                                <i class="fa-solid fa-photo-film text-5xl text-[#38BDF8] group-hover:scale-110 transition-transform"></i>
-                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#38BDF8] text-xs font-semibold backdrop-blur-sm border border-[#293449]">Media Production</span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#38BDF8] transition-colors">Humanitarian Media & Field Coverage</h3>
-                                <p class="text-xs font-medium text-[#38BDF8]">Islamic Aid Bangladesh</p>
-                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
-                                    Media documentation, field reporting photography, videography, and digital storytelling for humanitarian development programs across Bangladesh.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="p-6 pt-0 space-y-4">
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Videography</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Field Reporting</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Content</span>
-                            </div>
-                            <button onclick="openProjectModal('Humanitarian Media & Field Coverage', 'Islamic Aid Bangladesh', 'Media documentation, field reporting photography, videography, and digital storytelling for humanitarian development programs across Bangladesh.', ['Videography', 'Field Reporting', 'Digital Communication'], 'IT & Media Officer', 'Ongoing Project')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-[#38BDF8] hover:text-white text-[#38BDF8] light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
-                                View Case Details <i class="fa-solid fa-arrow-right"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Project 2 -->
-                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="it">
-                        <div>
-                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
-                                <i class="fa-solid fa-network-wired text-5xl text-[#8B5CF6] group-hover:scale-110 transition-transform"></i>
-                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-[#8B5CF6] text-xs font-semibold backdrop-blur-sm border border-[#293449]">IT Operations</span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-[#8B5CF6] transition-colors">Organizational IT & Digital Support</h3>
-                                <p class="text-xs font-medium text-[#8B5CF6]">Phulkuri Ashar & Islamic Aid</p>
-                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
-                                    Managing daily IT infrastructure, hardware troubleshooting, software configuration, system upgrades, and organizational digital workflows.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="p-6 pt-0 space-y-4">
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Troubleshooting</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Networking</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Tech Support</span>
-                            </div>
-                            <button onclick="openProjectModal('Organizational IT & Digital Support', 'Phulkuri Ashar & Islamic Aid Bangladesh', 'Managing daily IT infrastructure, hardware troubleshooting, software configuration, system upgrades, and organizational digital workflows.', ['IT Infrastructure', 'Hardware Support', 'Network Maintenance'], 'IT Specialist / Officer', '2022 – Present')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-[#8B5CF6] hover:text-white text-[#8B5CF6] light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
-                                View Case Details <i class="fa-solid fa-arrow-right"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Project 3 -->
-                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="marketing">
-                        <div>
-                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
-                                <i class="fa-solid fa-rectangle-ad text-5xl text-emerald-400 group-hover:scale-110 transition-transform"></i>
-                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-emerald-400 text-xs font-semibold backdrop-blur-sm border border-[#293449]">Digital Marketing</span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-emerald-400 transition-colors">Digital Campaign & Content Planning</h3>
-                                <p class="text-xs font-medium text-emerald-400">N Islam Group</p>
-                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
-                                    Strategic campaign implementation, social media content design, audience engagement strategies, and branding communication.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="p-6 pt-0 space-y-4">
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Social Media</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Strategy</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Graphics</span>
-                            </div>
-                            <button onclick="openProjectModal('Digital Campaign & Content Planning', 'N Islam Group', 'Strategic campaign implementation, social media content design, audience engagement strategies, and branding communication.', ['Digital Marketing', 'SEO', 'Social Media Strategy'], 'Digital Marketing Executive', 'Jul 2025 – Dec 2025')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-emerald-500 hover:text-white text-emerald-400 light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
-                                View Case Details <i class="fa-solid fa-arrow-right"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Project 4 -->
-                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="training">
-                        <div>
-                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
-                                <i class="fa-solid fa-graduation-cap text-5xl text-amber-400 group-hover:scale-110 transition-transform"></i>
-                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-amber-400 text-xs font-semibold backdrop-blur-sm border border-[#293449]">Training</span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-amber-400 transition-colors">Technical Training & Digital Literacy</h3>
-                                <p class="text-xs font-medium text-amber-400">City Computer & Workshops</p>
-                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
-                                    Delivering structured computer learning sessions, office software instruction, AI productivity workshops, and digital literacy training.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="p-6 pt-0 space-y-4">
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Instruction</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Computer Skills</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">AI Productivity</span>
-                            </div>
-                            <button onclick="openProjectModal('Technical Training & Digital Literacy', 'City Computer & Corporate Workshops', 'Delivering structured computer learning sessions, office software instruction, AI productivity workshops, and digital literacy training.', ['Teaching', 'Curriculum Design', 'Digital Literacy'], 'Instructor', '2019 – Present')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-amber-500 hover:text-white text-amber-400 light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
-                                View Case Details <i class="fa-solid fa-arrow-right"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Project 5 -->
-                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="publishing">
-                        <div>
-                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
-                                <i class="fa-solid fa-newspaper text-5xl text-rose-400 group-hover:scale-110 transition-transform"></i>
-                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-rose-400 text-xs font-semibold backdrop-blur-sm border border-[#293449]">Publishing</span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-rose-400 transition-colors">Editorial & Feature Publishing</h3>
-                                <p class="text-xs font-medium text-rose-400">bdchild24.com</p>
-                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
-                                    Managing online publishing content, feature editorial review, article curation, and youth-focused content development.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="p-6 pt-0 space-y-4">
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Editorial</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Digital Portal</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Writing</span>
-                            </div>
-                            <button onclick="openProjectModal('Editorial & Feature Publishing', 'bdchild24.com', 'Managing online publishing content, feature editorial review, article curation, and youth-focused content development.', ['Feature Editing', 'Content Management', 'Journalism'], 'Feature Editor', 'Jan 2022 – Jun 2025')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-rose-500 hover:text-white text-rose-400 light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
-                                View Case Details <i class="fa-solid fa-arrow-right"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Project 6 -->
-                    <div class="project-card group rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 overflow-hidden shadow-lg flex flex-col justify-between" data-category="web">
-                        <div>
-                            <div class="relative h-48 bg-gradient-to-br from-[#111827] to-[#161F32] light:from-slate-100 light:to-slate-200 flex items-center justify-center p-6 border-b border-[#293449] light:border-slate-200">
-                                <i class="fa-brands fa-wordpress-simple text-5xl text-sky-400 group-hover:scale-110 transition-transform"></i>
-                                <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1020]/80 text-sky-400 text-xs font-semibold backdrop-blur-sm border border-[#293449]">Web Dev</span>
-                            </div>
-                            <div class="p-6 space-y-3">
-                                <h3 class="text-xl font-bold text-[#F8FAFC] light:text-slate-900 group-hover:text-sky-400 transition-colors">WordPress & Web Customization</h3>
-                                <p class="text-xs font-medium text-sky-400">Independent Projects</p>
-                                <p class="text-sm text-[#A7B3C7] light:text-slate-600 line-clamp-3">
-                                    Developing and customizing WordPress sites, configuring themes and plugins, optimizing performance, and managing content setups.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="p-6 pt-0 space-y-4">
-                            <div class="flex flex-wrap gap-1.5">
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">WordPress</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">Web Design</span>
-                                <span class="px-2 py-0.5 rounded bg-[#111827] light:bg-slate-100 text-[11px] text-[#A7B3C7] light:text-slate-600">CMS</span>
-                            </div>
-                            <button onclick="openProjectModal('WordPress & Web Customization', 'Independent & Organization Websites', 'Developing and customizing WordPress sites, configuring themes and plugins, optimizing performance, and managing content setups.', ['WordPress', 'HTML/CSS', 'CMS Setup'], 'Web Developer', 'Ongoing')" class="w-full py-2.5 rounded-xl bg-[#111827] light:bg-slate-100 hover:bg-sky-500 hover:text-white text-sky-400 light:text-slate-800 text-xs font-bold transition-all border border-[#293449] light:border-slate-300 flex items-center justify-center gap-2">
-                                View Case Details <i class="fa-solid fa-arrow-right"></i>
-                            </button>
-                        </div>
-                    </div>
-
-                </div>
-
-                <div class="text-center mt-12">
-                    <a href="https://github.com/Asm-Rumman" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#161F32] light:bg-white text-[#F8FAFC] light:text-slate-800 font-semibold text-sm border border-[#293449] light:border-slate-300 hover:border-[#38BDF8] transition-all">
-                        <i class="fa-brands fa-github"></i> More on GitHub
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Certifications & Professional Development Section -->
-        <section id="certifications" class="py-20 bg-[#111827] light:bg-slate-100/70 border-y border-[#293449] light:border-slate-200">
+        <section id="certifications" class="py-20">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <!-- Section Header -->
                 <div class="text-center max-w-3xl mx-auto space-y-3 mb-12">
                     <span class="text-[#38BDF8] font-bold text-xs uppercase tracking-widest">Continuous Learning</span>
                     <h2 class="text-3xl sm:text-4xl font-extrabold text-[#F8FAFC] light:text-slate-900 tracking-tight">Certifications & Training</h2>
-                    <p class="text-base text-[#A7B3C7] light:text-slate-600">A verified list of completed courses, workshops, and technical training modules.</p>
+                    <p class="text-base text-[#A7B3C7] light:text-slate-600">Completed courses, workshops and technical training.</p>
                 </div>
 
                 <!-- Search & Filter Controls -->
@@ -1042,7 +1101,7 @@
                 </div>
 
                 <!-- Certifications Grid -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="certGrid">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="certGrid" data-collapsed="true">
                     
                     <!-- Cert 1 -->
                     <div class="cert-item p-6 rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 shadow-md space-y-3 hover:border-[#38BDF8] transition-all">
@@ -1244,11 +1303,11 @@
                     </div>
 
                 </div>
+                <div class="text-center mt-8"><button type="button" id="certMore" class="px-6 py-3 rounded-xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 text-[#F8FAFC] light:text-slate-900 font-semibold text-sm hover:border-[#38BDF8] transition-all">Show all 20 courses</button></div>
             </div>
         </section>
 
-        <!-- Education Section -->
-        <section id="education" class="py-20">
+        <section id="education" class="py-20 bg-[#111827] light:bg-slate-100/70 border-y border-[#293449] light:border-slate-200">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <!-- Section Header -->
@@ -1353,6 +1412,18 @@
                 </div>
             </div>
         </section>
+
+        <!-- Testimonials: stays hidden until you add entries to TESTIMONIALS near the end of this file -->
+        <section id="testimonials" class="py-20" hidden>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#F8FAFC] light:text-slate-900 tracking-tight text-center mb-12">What People Say</h2>
+                <div id="testimonialList" class="flex flex-wrap justify-center gap-6"></div>
+            </div>
+        </section>
+        <template id="testimonialCard"><figure class="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] p-6 rounded-2xl bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 shadow-lg space-y-4">
+            <blockquote class="text-sm text-[#A7B3C7] light:text-slate-600 leading-relaxed"></blockquote>
+            <figcaption><strong class="block text-[#F8FAFC] light:text-slate-900"></strong><span class="text-xs text-[#38BDF8]"></span></figcaption>
+        </figure></template>
 
         <!-- Contact Callout Section -->
         <section class="py-16 bg-gradient-to-r from-[#111827] via-[#161F32] to-[#111827] border-y border-[#293449] light:border-slate-200">
@@ -1718,6 +1789,55 @@
                 : 'Sorry, your message could not be sent. Please email asmrumman2000@gmail.com instead.';
             if (ok) contactForm.reset();
         });
+    </script>
+
+    <!-- Case study window -->
+    <dialog id="caseDialog" aria-labelledby="caseTitle" class="p-0 rounded-2xl max-w-3xl w-[calc(100%-2rem)] bg-[#161F32] light:bg-white border border-[#293449] light:border-slate-200 shadow-2xl backdrop:bg-black/80">
+        <img id="caseImg" alt="" class="w-full border-b border-[#293449] light:border-slate-200">
+        <div class="p-6 sm:p-8 space-y-5 text-sm text-[#A7B3C7] light:text-slate-600 leading-relaxed">
+            <h2 id="caseTitle" class="text-2xl font-bold text-[#F8FAFC] light:text-slate-900"></h2>
+            <div><h3 class="font-bold text-[#F8FAFC] light:text-slate-900 mb-1">The problem</h3><p id="caseProb"></p></div>
+            <div><h3 class="font-bold text-[#F8FAFC] light:text-slate-900 mb-1">What it does</h3><p id="caseBuilt"></p></div>
+            <div><h3 class="font-bold text-[#F8FAFC] light:text-slate-900 mb-2">Key points</h3><ul id="casePts" class="grid sm:grid-cols-2 gap-2"></ul></div>
+            <p class="text-xs">Portfolio project. All names and figures in the picture are sample data.</p>
+            <div class="flex flex-wrap gap-3 pt-2">
+                <a id="caseLink" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-[#38BDF8] text-[#0B1020] text-xs font-bold">View Code on GitHub</a>
+                <button type="button" onclick="caseDialog.close()" class="px-5 py-3 rounded-xl bg-[#111827] light:bg-slate-200 text-[#F8FAFC] light:text-slate-900 text-xs font-bold">Close</button>
+            </div>
+        </div>
+    </dialog>
+    <script>
+        const CASES = {"clinic": {"t": "Clinic Booking System", "repo": "django-clinic-booking", "prob": "Clinics that rely on paper diaries or chat messages end up with double bookings, odd-hour appointments and no quick view of who is free.", "built": "Each doctor's working hours become bookable time slots. The rules live in one place, so the public form, the staff page and the admin all follow them.", "pts": ["No doctor or patient can be double-booked", "Cancelled slots become free again at once", "Patient names never appear on the public page", "51 automated tests"]}, "roster": {"t": "Volunteer Shift Planner", "repo": "django-volunteer-roster", "prob": "Shifts planned in a chat or spreadsheet get overfilled, and one person ends up in two places at the same time.", "built": "A web app that keeps one shared list of volunteers and shifts, and refuses any assignment that breaks the rules.", "pts": ["Capacity limit on every shift", "Overlapping shifts are blocked", "Only eligible volunteers can be selected", "Each roster downloads as a CSV file"]}, "kanban": {"t": "Kanban Board", "repo": "js-kanban-board", "prob": "Teams track tasks in long lists, and the \"doing\" pile quietly grows until nothing gets finished.", "built": "A task board that can cap each column. When a column is full, new cards are refused with a clear message.", "pts": ["Limits on work in progress", "The same rules run the web page and a command-line tool", "Saves in the browser", "No external packages"]}, "log": {"t": "Web Server Log Analyzer", "repo": "python-log-analyzer", "prob": "Server logs are long and hard to read when a website is slow or its pages are failing.", "built": "One command turns a raw log into a short summary of traffic, busiest pages, errors and peak hours.", "pts": ["Reads Apache and Nginx logs", "Outputs text, JSON or Markdown", "Reports lines it cannot read instead of crashing", "Uses only Python's standard library"]}};
+        const caseDialog = document.getElementById('caseDialog');
+        function openCase(id) {
+            const c = CASES[id];
+            caseImg.src = id + '.jpg'; caseImg.alt = 'Screenshot of ' + c.t;
+            caseTitle.textContent = c.t; caseProb.textContent = c.prob; caseBuilt.textContent = c.built;
+            casePts.replaceChildren(...c.pts.map(t => { const li = document.createElement('li'); li.textContent = '✓ ' + t; return li; }));
+            caseLink.href = 'https://github.com/Asm-Rumman/' + c.repo;
+            caseDialog.showModal(); caseDialog.scrollTop = 0;
+        }
+        caseDialog.addEventListener('click', e => { if (e.target === caseDialog) caseDialog.close(); });
+        // ===== TESTIMONIALS: add real quotes here, one line each =====
+        // Example: { quote: 'What they said', name: 'Full name', role: 'Job title, Organization' },
+        const TESTIMONIALS = [
+
+        ];
+        if (TESTIMONIALS.length) {
+            document.getElementById('testimonials').hidden = false;
+            for (const t of TESTIMONIALS) {
+                const c = document.getElementById('testimonialCard').content.cloneNode(true);
+                c.querySelector('blockquote').textContent = t.quote;
+                c.querySelector('strong').textContent = t.name;
+                c.querySelector('span').textContent = t.role;
+                document.getElementById('testimonialList').append(c);
+            }
+        }
+        // Courses: show six first; searching looks through all of them
+        const certGridEl = document.getElementById('certGrid'), certMore = document.getElementById('certMore');
+        const setCerts = open => { certGridEl.dataset.collapsed = String(!open); certMore.textContent = open ? 'Show fewer courses' : 'Show all 20 courses'; };
+        certMore.addEventListener('click', () => setCerts(certGridEl.dataset.collapsed === 'true'));
+        document.getElementById('certSearch').addEventListener('input', e => setCerts(e.target.value.trim() !== ''));
     </script>
 </body>
 </html>
